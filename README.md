@@ -120,7 +120,8 @@ and a space carries the slugs of its `Engage` roles.
 ## Grants
 
 - **Workspace → User**: All users are members of the workspace
-- **Scope Resource → User/Group**: Role assignments (e.g., "Workspace Owner on C1-twilio-test")
+- **Role → User/Group**: Workspace-scoped role assignments, such as `Workspace Owner`, land on `role:<role-id>:member`
+- **Scope Resource → User/Group**: Role assignments scoped to a source, warehouse, function or space, such as `source:<source-id>:source_admin`
 - **Group → User**: Group membership grants
 
 # Provisioning
