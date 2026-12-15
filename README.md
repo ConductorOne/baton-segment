@@ -94,7 +94,7 @@ baton resources
 
 ## Entitlements
 
-Role-based entitlements are created on **scope resources** (workspace, source, warehouse, function, space) using the ternary relationship model: `Principal → Role → Scope Resource`.
+Role-based entitlements are created on **scope resources** (source, warehouse, function, space) using the ternary relationship model: `Principal → Role → Scope Resource`. The workspace itself carries only `member`.
 
 | Resource Type | Entitlement | Example | Description |
 |---------------|-------------|---------|-------------|
