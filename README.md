@@ -4,7 +4,7 @@
 
 `baton-segment` is a connector for Twilio Segment built using the [Baton SDK](https://github.com/conductorone/baton-sdk). It syncs IAM users, groups, roles, invitations, and resource access from your Segment workspace for complete access visibility.
 
-Check out [Baton](https://github.com/conductorone/baton) to learn more about the project in general.
+Check out [Baton](https://github.com/conductorone/baton-sdk) to learn more about the project in general.
 
 # Prerequisites
 
@@ -56,13 +56,12 @@ baton resources
 
 ```bash
 docker run --rm -v $(pwd):/out -e BATON_TOKEN=your-access-token public.ecr.aws/conductorone/baton-segment:latest -f "/out/sync.c1z"
-docker run --rm -v $(pwd):/out ghcr.io/conductorone/baton:latest -f "/out/sync.c1z" resources
 ```
 
 ## source
 
 ```bash
-go install github.com/conductorone/baton/cmd/baton@main
+git clone --depth 1 https://github.com/ConductorOne/baton-sdk && (cd baton-sdk && go install ./cmd/baton)
 go install github.com/conductorone/baton-segment/cmd/baton-segment@main
 
 BATON_TOKEN=your-access-token baton-segment
